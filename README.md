@@ -1,6 +1,6 @@
 # NetPulse
 
-A multi-threaded, high-throughput Deep Packet Inspection (DPI) engine built in C++17. NetPulse decodes multi-layer network frames (L2–L7), performs real-time TLS Server Name Indication (SNI) extraction, and enforces flow-aware filtering policies across concurrent packet-processing pipelines.
+A multi-threaded, high-throughput Deep Packet Inspection (DPI) engine built in C++17. NetPulse decodes multi-layer network frames (L2–L7), performs real-time TLS Server Name Indication (SNI) extraction and enforces flow-aware filtering policies across concurrent packet-processing pipelines.
 
 It can:
 
@@ -37,6 +37,6 @@ data/output/   Generated output files
 build/         Build files and executable
 ```
 
-want the deets?? Check the [detailed documentation](docs/architecture-and-internals.md).
+ ### want the deets?? Check the [detailed documentation](docs/architecture-and-internals.md).
 
  ### PS: only to be used with PCAP files you are allowed to inspect. I suggest installing Wireshark to actually inspect your test files in real time.
